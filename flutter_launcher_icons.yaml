@@ -1,0 +1,9 @@
+# flutter pub run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  adaptive_icon_background: "assets/images/background.png"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  image_path: "assets/images/logo.png"
+  image_path_ios: "assets/images/adaptive-logo.png"
+  remove_alpha_ios: true
